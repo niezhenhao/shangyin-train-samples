@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "上音样本采集事件（events.jsonl 单行）",
+  "description": "上音 App v4.1.2 测试版 SampleCollector 输出的事件格式，每行一个 JSON 对象。已内建脱敏：手机号/邮箱/身份证/长数字串打码，含余额/支付/账号/密码/订单号/银行卡/身份证的文案直接丢弃。",
+  "type": "object",
+  "required": ["seq", "ts", "stage", "action", "channel", "pkg", "activity", "texts"],
+  "properties": {
+    "seq": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "事件序号，从 1 递增，与 shots/<seq>_<stage>.jpg 对齐"
+    },
+    "ts": {
+      "type": "string",
+      "pattern": "^[0-9]{8}_[0-9]{6}_[0-9]{3}$",
+      "description": "事件时间 yyyyMMdd_HHmmss_SSS"
+    },
+    "stage": {
+      "type": "string",
+      "description": "业务阶段标签，如 launch / splash / free_listen / puzzle / ad / claim_check"
+    },
+    "action": {
+      "type": "string",
+      "description": "本步动作，如 tap / wait_ad_close / back / verify_balance"
+    },
+    "channel": {
+      "type": "string",
+      "enum": ["A11Y", "SHIZUKU", "-"],
+      "description": "执行通道：无障碍 / Shizuku / 未指定"
+    },
+    "pkg": {
+      "type": "string",
+      "description": "前台应用包名，未取到为空串"
+    },
+    "activity": {
+      "type": "string",
+      "description": "前台 Activity 全名，未取到为空串"
+    },
+    "tap": {
+      "type": "array",
+      "items": {"type": "integer", "minimum": 0},
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "点击绝对坐标 [x, y]（px）；未发生点击时该字段缺省"
+    },
+    "note": {
+      "type": "string",
+      "description": "人工可读备注"
+    },
+    "texts": {
+      "type": "array",
+      "items": {"type": "string"},
+      "maxItems": 24,
+      "description": "该时刻页面关键文案（已脱敏、去重、最多 24 条）"
+    }
+  },
+  "additionalProperties": false,
+  "x-sidecar-files": {
+    "shots/<seq>_<stage>.jpg": "与事件对齐的屏幕截图，JPEG 质量 82",
+    "manifest.md": "同一会话的人读汇总（生成时间、事件条数、截图张数、最近 400 条事件）"
+  }
+}

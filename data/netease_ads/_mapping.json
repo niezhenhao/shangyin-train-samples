@@ -1,0 +1,518 @@
+[
+ {
+  "seq": 1,
+  "file": "001_142913_ad_entry_list.png",
+  "clock": "14:29:13",
+  "stage": "ad"
+ },
+ {
+  "seq": 2,
+  "file": "002_142918_ad_entry_list.png",
+  "clock": "14:29:18",
+  "stage": "ad"
+ },
+ {
+  "seq": 3,
+  "file": "003_142925_ad_entry_list.png",
+  "clock": "14:29:25",
+  "stage": "ad"
+ },
+ {
+  "seq": 4,
+  "file": "004_142933_ad_entry_list.png",
+  "clock": "14:29:33",
+  "stage": "ad"
+ },
+ {
+  "seq": 5,
+  "file": "005_142943_ad_entry_list.png",
+  "clock": "14:29:43",
+  "stage": "ad"
+ },
+ {
+  "seq": 6,
+  "file": "006_142955_ad_entry_list.png",
+  "clock": "14:29:55",
+  "stage": "ad"
+ },
+ {
+  "seq": 7,
+  "file": "007_143008_ad_entry_list.png",
+  "clock": "14:30:08",
+  "stage": "ad"
+ },
+ {
+  "seq": 8,
+  "file": "008_143022_ad_entry_list.png",
+  "clock": "14:30:22",
+  "stage": "ad"
+ },
+ {
+  "seq": 9,
+  "file": "009_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 10,
+  "file": "010_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 11,
+  "file": "011_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 12,
+  "file": "012_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 13,
+  "file": "013_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 14,
+  "file": "014_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 15,
+  "file": "015_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 16,
+  "file": "016_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 17,
+  "file": "017_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 18,
+  "file": "018_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 19,
+  "file": "019_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 20,
+  "file": "020_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 21,
+  "file": "021_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 22,
+  "file": "022_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 23,
+  "file": "023_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 24,
+  "file": "024_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 25,
+  "file": "025_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 26,
+  "file": "026_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 27,
+  "file": "027_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 28,
+  "file": "028_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 29,
+  "file": "029_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 30,
+  "file": "030_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 31,
+  "file": "031_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 32,
+  "file": "032_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 33,
+  "file": "033_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 34,
+  "file": "034_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 35,
+  "file": "035_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 36,
+  "file": "036_143201_honor_confirm.png",
+  "clock": "14:32:01",
+  "stage": "honor"
+ },
+ {
+  "seq": 37,
+  "file": "037_143334_netease_inner_jd_h5.png",
+  "clock": "14:33:34",
+  "stage": "netease"
+ },
+ {
+  "seq": 38,
+  "file": "038_143334_netease_inner_jd_h5.png",
+  "clock": "14:33:34",
+  "stage": "netease"
+ },
+ {
+  "seq": 39,
+  "file": "039_143334_netease_inner_jd_h5.png",
+  "clock": "14:33:34",
+  "stage": "netease"
+ },
+ {
+  "seq": 40,
+  "file": "040_143334_netease_inner_jd_h5.png",
+  "clock": "14:33:34",
+  "stage": "netease"
+ },
+ {
+  "seq": 41,
+  "file": "041_143335_netease_inner_jd_h5.png",
+  "clock": "14:33:35",
+  "stage": "netease"
+ },
+ {
+  "seq": 42,
+  "file": "042_143335_netease_inner_jd_h5.png",
+  "clock": "14:33:35",
+  "stage": "netease"
+ },
+ {
+  "seq": 43,
+  "file": "043_143336_netease_inner_jd_h5.png",
+  "clock": "14:33:36",
+  "stage": "netease"
+ },
+ {
+  "seq": 44,
+  "file": "044_143336_netease_inner_jd_h5.png",
+  "clock": "14:33:36",
+  "stage": "netease"
+ },
+ {
+  "seq": 45,
+  "file": "045_143336_netease_inner_jd_h5.png",
+  "clock": "14:33:36",
+  "stage": "netease"
+ },
+ {
+  "seq": 46,
+  "file": "046_143337_netease_inner_jd_h5.png",
+  "clock": "14:33:37",
+  "stage": "netease"
+ },
+ {
+  "seq": 47,
+  "file": "047_143337_netease_inner_jd_h5.png",
+  "clock": "14:33:37",
+  "stage": "netease"
+ },
+ {
+  "seq": 48,
+  "file": "048_143337_netease_inner_jd_h5.png",
+  "clock": "14:33:37",
+  "stage": "netease"
+ },
+ {
+  "seq": 49,
+  "file": "049_143337_netease_inner_jd_h5.png",
+  "clock": "14:33:37",
+  "stage": "netease"
+ },
+ {
+  "seq": 50,
+  "file": "050_143338_netease_inner_jd_h5.png",
+  "clock": "14:33:38",
+  "stage": "netease"
+ },
+ {
+  "seq": 51,
+  "file": "051_143338_netease_inner_jd_h5.png",
+  "clock": "14:33:38",
+  "stage": "netease"
+ },
+ {
+  "seq": 52,
+  "file": "052_143339_netease_inner_jd_h5.png",
+  "clock": "14:33:39",
+  "stage": "netease"
+ },
+ {
+  "seq": 53,
+  "file": "053_143340_netease_inner_jd_h5.png",
+  "clock": "14:33:40",
+  "stage": "netease"
+ },
+ {
+  "seq": 54,
+  "file": "054_143340_netease_inner_jd_h5.png",
+  "clock": "14:33:40",
+  "stage": "netease"
+ },
+ {
+  "seq": 55,
+  "file": "055_143341_netease_inner_jd_h5.png",
+  "clock": "14:33:41",
+  "stage": "netease"
+ },
+ {
+  "seq": 56,
+  "file": "056_143341_netease_inner_jd_h5.png",
+  "clock": "14:33:41",
+  "stage": "netease"
+ },
+ {
+  "seq": 57,
+  "file": "057_143342_netease_inner_jd_h5.png",
+  "clock": "14:33:42",
+  "stage": "netease"
+ },
+ {
+  "seq": 58,
+  "file": "058_143342_netease_inner_jd_h5.png",
+  "clock": "14:33:42",
+  "stage": "netease"
+ },
+ {
+  "seq": 59,
+  "file": "059_143723_taobao_tms_landing.png",
+  "clock": "14:37:23",
+  "stage": "taobao"
+ },
+ {
+  "seq": 60,
+  "file": "060_143723_taobao_tms_landing.png",
+  "clock": "14:37:23",
+  "stage": "taobao"
+ },
+ {
+  "seq": 61,
+  "file": "061_143724_taobao_tms_landing.png",
+  "clock": "14:37:24",
+  "stage": "taobao"
+ },
+ {
+  "seq": 62,
+  "file": "062_143909_taobao_triver_welcome.png",
+  "clock": "14:39:09",
+  "stage": "taobao"
+ },
+ {
+  "seq": 63,
+  "file": "063_143909_taobao_triver_welcome.png",
+  "clock": "14:39:09",
+  "stage": "taobao"
+ },
+ {
+  "seq": 64,
+  "file": "064_143910_taobao_triver_welcome.png",
+  "clock": "14:39:10",
+  "stage": "taobao"
+ },
+ {
+  "seq": 65,
+  "file": "065_144048_freelisten_misclick.png",
+  "clock": "14:40:48",
+  "stage": "freelisten"
+ },
+ {
+  "seq": 66,
+  "file": "066_144244_freelisten_after_first.png",
+  "clock": "14:42:44",
+  "stage": "freelisten"
+ },
+ {
+  "seq": 67,
+  "file": "067_144246_ad_entry_list2.png",
+  "clock": "14:42:46",
+  "stage": "ad"
+ },
+ {
+  "seq": 68,
+  "file": "068_144336_huawei_ad_pps.png",
+  "clock": "14:43:36",
+  "stage": "huawei"
+ },
+ {
+  "seq": 69,
+  "file": "069_144336_huawei_ad_pps.png",
+  "clock": "14:43:36",
+  "stage": "huawei"
+ },
+ {
+  "seq": 70,
+  "file": "070_144336_huawei_ad_pps.png",
+  "clock": "14:43:36",
+  "stage": "huawei"
+ },
+ {
+  "seq": 71,
+  "file": "071_144336_huawei_ad_pps.png",
+  "clock": "14:43:36",
+  "stage": "huawei"
+ },
+ {
+  "seq": 72,
+  "file": "072_144337_huawei_ad_pps.png",
+  "clock": "14:43:37",
+  "stage": "huawei"
+ },
+ {
+  "seq": 73,
+  "file": "073_144337_huawei_ad_pps.png",
+  "clock": "14:43:37",
+  "stage": "huawei"
+ },
+ {
+  "seq": 74,
+  "file": "074_144338_huawei_ad_pps.png",
+  "clock": "14:43:38",
+  "stage": "huawei"
+ },
+ {
+  "seq": 75,
+  "file": "075_144338_huawei_ad_pps.png",
+  "clock": "14:43:38",
+  "stage": "huawei"
+ },
+ {
+  "seq": 76,
+  "file": "076_144338_huawei_ad_pps.png",
+  "clock": "14:43:38",
+  "stage": "huawei"
+ },
+ {
+  "seq": 77,
+  "file": "077_144338_huawei_ad_pps.png",
+  "clock": "14:43:38",
+  "stage": "huawei"
+ },
+ {
+  "seq": 78,
+  "file": "078_144338_huawei_ad_pps.png",
+  "clock": "14:43:38",
+  "stage": "huawei"
+ },
+ {
+  "seq": 79,
+  "file": "079_144338_huawei_ad_pps.png",
+  "clock": "14:43:38",
+  "stage": "huawei"
+ },
+ {
+  "seq": 80,
+  "file": "080_144339_huawei_ad_pps.png",
+  "clock": "14:43:39",
+  "stage": "huawei"
+ },
+ {
+  "seq": 81,
+  "file": "081_144339_huawei_ad_pps.png",
+  "clock": "14:43:39",
+  "stage": "huawei"
+ },
+ {
+  "seq": 82,
+  "file": "082_144339_huawei_ad_pps.png",
+  "clock": "14:43:39",
+  "stage": "huawei"
+ },
+ {
+  "seq": 83,
+  "file": "083_144339_huawei_ad_pps.png",
+  "clock": "14:43:39",
+  "stage": "huawei"
+ },
+ {
+  "seq": 84,
+  "file": "084_144340_huawei_ad_pps.png",
+  "clock": "14:43:40",
+  "stage": "huawei"
+ },
+ {
+  "seq": 85,
+  "file": "085_144340_huawei_ad_pps.png",
+  "clock": "14:43:40",
+  "stage": "huawei"
+ },
+ {
+  "seq": 86,
+  "file": "086_144447_freelisten_final.png",
+  "clock": "14:44:47",
+  "stage": "freelisten"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "seq": 1,
+  "t": 2.4,
+  "name": "1796020153_ad01.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 2,
+  "t": 7.0,
+  "name": "1796020156_ad02.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 3,
+  "t": 13.7,
+  "name": "1796020163_ad03.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 4,
+  "t": 21.6,
+  "name": "1796020171_ad04.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 5,
+  "t": 32.0,
+  "name": "1796020181_ad05.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 6,
+  "t": 43.7,
+  "name": "1796020192_ad06.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 7,
+  "t": 56.7,
+  "name": "1796020206_ad07.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ },
+ {
+  "seq": 8,
+  "t": 70.9,
+  "name": "1796020220_ad08.png",
+  "pkg": "com.netease.cloudmusic",
+  "activity": "com.netease.cloudmusic.music.biz.rn.activity.CloudMusicRNActivity"
+ }
+]
